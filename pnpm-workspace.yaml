@@ -1,0 +1,19 @@
+# pnpm settings for this fork. Upstream Quartz uses npm (package-lock.json); we keep that file
+# untouched for clean upstream merges and regenerate pnpm-lock.yaml from it with `pnpm import`.
+packages:
+  - scripts
+
+# Supply-chain hardening: only install versions published at least 1 day ago.
+minimumReleaseAge: 1440
+minimumReleaseAgeExclude:
+  # Quartz's own plugin packages, released together with upstream Quartz, whose source we
+  # already merge and trust. Without this, `pnpm import` fails right after an upstream release.
+  - "@quartz-community/*"
+  - "@quartz-themes/*"
+
+# Dependency install scripts stay off. These three only verify or rebuild what their prebuilt
+# platform packages already provide, so Quartz works without running them.
+allowBuilds:
+  "@parcel/watcher": false
+  esbuild: false
+  protobufjs: false

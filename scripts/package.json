@@ -1,0 +1,9 @@
+{
+  "name": "masaki39-site-scripts",
+  "private": true,
+  "type": "module",
+  "description": "Dependencies of this fork's own CI scripts, kept out of Quartz's package.json to avoid upstream merge conflicts.",
+  "dependencies": {
+    "@google-analytics/data": "7.3.0"
+  }
+}
