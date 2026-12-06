@@ -5,7 +5,6 @@ aliases:
   - 📘Quartz4で無料でObsidian Publishを代替する
 tags:
   - note/publish
-cssclasses:
 title:
 description:
 ---

@@ -26,7 +26,7 @@ JSON-->|Citations|Obsidian
 全体のワークフローは別記事にて
 
 > [!seealso] Seealso
-> [[Zotero×Obsidian 文献管理のすゝめ]]
+> [[📘Zotero×Obsidian 文献管理のすゝめ]]
 
 # テンプレート
 

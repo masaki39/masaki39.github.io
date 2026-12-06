@@ -5,7 +5,6 @@ aliases:
   - 📘Templaterでフロントマターを書き換える
 tags:
   - note/publish
-cssclasses:
 ---
 
 # Templater プラグインについて
@@ -136,7 +135,7 @@ authors:
 
 無事分割できた
 分割できると、個別に指定することができるので dataview で扱える
-詳細な使い方は別記事→　[[Dataviewの使い方]]
+詳細な使い方は別記事→　[[📘Dataviewの使い方]]
 
 例えば
 

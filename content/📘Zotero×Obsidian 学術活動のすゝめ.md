@@ -13,7 +13,7 @@ title: 📘Zotero×Obsidian 学術活動のすゝめ
 およそ 1 年前から文献管理ソフト Zotero と最強のメモツール Obsidian を用いた文献管理方法を行っている
 
 > [!NOTE] seealso
-> [[Zotero×Obsidian 文献管理のすゝめ|📘Zotero×Obsidian 文献管理のすゝめ]]
+> [[📘Zotero×Obsidian 文献管理のすゝめ|📘Zotero×Obsidian 文献管理のすゝめ]]
 
 私以外にも同様の記事をアップする人もちらほらおり、現在引用されがちなのは
 

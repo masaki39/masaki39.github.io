@@ -5,7 +5,6 @@ aliases:
   - 📘Zotero×Obsidian 文献管理のすゝめ
 tags:
   - note/publish
-cssclasses:
 title: 📘Zotero×Obsidian 文献管理のすゝめ
 socialImage: https://filedn.com/lF97wFVWosQpHEoDAbvva0h/ogp/DALL%C2%B7E%202024-05-11%2020.44.50%20-%20A%20visually%20appealing%20OGP%20image%20for%20a%20blog%20post%20titled%20'Zotero%20%C3%97%20Obsidian%20for%20Literature%20Management'.%20The%20image%20should%20depict%20a%20digital%20workspace%20featu.jpg
 ---
@@ -319,7 +318,7 @@ Obsidian の売りは自由度の高さにある
 > [!info] ~~2023-12-06 追記~~
 > ~~Citations プラグインで authors が分割されない問題を Templater で解決してみた記事~~
 > ~~First author を抽出したいなら~~
-> [Templaterでフロントマターを書き換える](Templaterでフロントマターを書き換える.md)
+> [📘Templaterでフロントマターを書き換える](📘Templaterでフロントマターを書き換える.md)
 >
 > > [!info] 2024-02-05 追記
 > > authors の前後に [] を書くだけで配列として認識されることに気がついた
@@ -332,7 +331,7 @@ Obsidian の売りは自由度の高さにある
 使用方法は別記事に記載
 
 > [!seealso] Seealso
-> [[Dataviewの使い方]]
+> [[📘Dataviewの使い方]]
 
 dataview を使用して、抽出したい table を設定したら完成
 
@@ -368,7 +367,7 @@ Zotero の同期に WebDAV を使用する
 > [!info] 2024-02-05 追記
 > より良い同期を求めて Self-hosted LiveSync に移行した
 > 設定難易度はかなり高いが、やる価値あり
-> [[Self-hosted LiveSyncの初期設定]]
+> [[📘Self-hosted LiveSyncの初期設定]]
 
 # 最後に
 

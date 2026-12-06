@@ -5,7 +5,6 @@ aliases:
   - 📘購入したUSB-Cハブモニターが素晴らしかった話
 tags:
   - note/publish
-cssclasses: 
 title: 📘購入したUSB-Cハブモニターが素晴らしかった話
 ---
 

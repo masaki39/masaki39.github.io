@@ -5,7 +5,6 @@ aliases:
   - 📘Dataviewを使い込む
 tags:
   - note/publish
-cssclasses:
 title: 📘Dataviewを使い込む
 ---
 

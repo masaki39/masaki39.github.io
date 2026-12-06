@@ -251,4 +251,4 @@ tp.系と組み合わせて最強の Template を作ろう (かなり高難易�
 
 > [!seealso] seealso
 > 
-> [[Templaterでフロントマターを書き換える]]
+> [[📘Templaterでフロントマターを書き換える]]

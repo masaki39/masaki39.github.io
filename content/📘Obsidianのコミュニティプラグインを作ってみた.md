@@ -14,10 +14,10 @@ title: 📘Obsidianのコミュニティプラグインを作ってみた
 
 > [!NOTE] seealso
 > 
-> - [[アウトラインで英文を書く|📘アウトラインで英文を書く]]
-> - [[Templaterでoutlinerを強化|📘Templaterでoutlinerを強化]]
-> - [[Templaterの結果を特定のセクションに出力|📘Templaterの結果を特定のセクションに出力]]
-> - [[ObsidianでBibliography付き文書を作成|📘ObsidianでBibliography付き文書を作成]]
+> - [[📘アウトラインで英文を書く|📘アウトラインで英文を書く]]
+> - [[📘Templaterでoutlinerを強化|📘Templaterでoutlinerを強化]]
+> - [[📘Templaterの結果を特定のセクションに出力|📘Templaterの結果を特定のセクションに出力]]
+> - [[📘ObsidianでBibliography付き文書を作成|📘ObsidianでBibliography付き文書を作成]]
 
 だいぶいろいろできるようになってきてふと思ったのが、
 

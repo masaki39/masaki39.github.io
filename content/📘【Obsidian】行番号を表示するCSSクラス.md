@@ -4,8 +4,6 @@ updated: 2025-07-22
 aliases: []
 tags:
   - note/publish
-cssclasses:
-  - line-number
 description: Obsidianで行番号を必要な時だけ表示させるためのCSSスニペット設定方法と、ノートのプロパティに`line-number`クラスを追加して行番号を制御するテクニックを紹介。
 ---
 

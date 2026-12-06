@@ -14,9 +14,9 @@ title: 📘ObsidianでBibliography付き文書を作成
 
 > [!NOTE] seealso
 > 
-> [[アウトラインで英文を書く|📘アウトラインで英文を書く]]
-> [[Templaterでoutlinerを強化|📘Templaterでoutlinerを強化]]
-> [[Templaterの結果を特定のセクションに出力|📘Templaterの結果を特定のセクションに出力]]
+> [[📘アウトラインで英文を書く|📘アウトラインで英文を書く]]
+> [[📘Templaterでoutlinerを強化|📘Templaterでoutlinerを強化]]
+> [[📘Templaterの結果を特定のセクションに出力|📘Templaterの結果を特定のセクションに出力]]
 
 かなり便利に文章を書けるが、1 つだけ問題点が･･･
 
@@ -60,7 +60,7 @@ Pandoc Plugin のドキュメントを確認→[Citations (work in progress) · 
 これは Citations プラグインを使用している場合はすでに存在するはず
 
 > [!NOTE] seealso
-> [[Zotero×Obsidian 文献管理のすゝめ|📘Zotero×Obsidian 文献管理のすゝめ]] 
+> [[📘Zotero×Obsidian 文献管理のすゝめ|📘Zotero×Obsidian 文献管理のすゝめ]] 
 
 以下が Citations プラグインを使用した文献管理概要図だ
 
@@ -131,7 +131,7 @@ Templater の出番である
 
 > [!NOTE] seealso
 > 
-> [[Templaterの結果を特定のセクションに出力|📘Templaterの結果を特定のセクションに出力]] 
+> [[📘Templaterの結果を特定のセクションに出力|📘Templaterの結果を特定のセクションに出力]] 
 
 今回はかなり私に特異的なロジックなのでスクリプトは省略
 

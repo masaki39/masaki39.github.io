@@ -5,7 +5,6 @@ aliases:
   - 📘Self-hosted LiveSyncの初期設定
 tags:
   - note/publish
-cssclasses:
 title: 📘Self-hosted LiveSyncの初期設定
 ---
 

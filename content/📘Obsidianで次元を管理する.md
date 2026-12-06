@@ -138,7 +138,7 @@ Wiki構造の性質上、近しいものへの到達は容易いが、遠いも�
 > 		- [[📘【Obsidian】Basesで開いているノートに関連するノートを抽出する]]
 > 		- [[📘Basesでデイリーノートを抽出]]
 > 	- 自作プラグイン
-> 		- [[Obsidianのコミュニティプラグインを作ってみた]]
+> 		- [[📘Obsidianのコミュニティプラグインを作ってみた]]
 > 		- [[📘さようならTemplater]]
 > - CSS
 > 	- [[📘【Obsidian】アクティブファイルに枠線をつけるCSSスニペット]]
@@ -154,13 +154,13 @@ Wiki構造の性質上、近しいものへの到達は容易いが、遠いも�
 > 	- [[📘Claude CodeとObsidianの連携]]
 > 	- [[📘Apple純正メモ帳の環境を整える]]
 > 	- Academic workflow
-> 		- [[Zotero×Obsidian 文献管理のすゝめ|📘Zotero×Obsidian 文献管理のすゝめ]]
-> 		- [[Zotero×Obsidian 学術活動のすゝめ|📘Zotero×Obsidian 学術活動のすゝめ]]
+> 		- [[📘Zotero×Obsidian 文献管理のすゝめ|📘Zotero×Obsidian 文献管理のすゝめ]]
+> 		- [[📘Zotero×Obsidian 学術活動のすゝめ|📘Zotero×Obsidian 学術活動のすゝめ]]
 > 		- [[📘ZOC(Zotero×Obsidian×Cursor)-２年かけて構築した研究者向け連携-]]
-> 		- [[ObsidianでBibliography付き文書を作成|📘ObsidianでBibliography付き文書を作成]]
+> 		- [[📘ObsidianでBibliography付き文書を作成|📘ObsidianでBibliography付き文書を作成]]
 > 	- Quartz
 > 		- [[📘【Obsidian】QuartzでVaultを自分だけが閲覧可能なサイトにする]]
-> 		- [[Quartz4で無料でObsidian Publishを代替する|📘Quartz4で無料でObsidian Publishを代替する]]
+> 		- [[📘Quartz4で無料でObsidian Publishを代替する|📘Quartz4で無料でObsidian Publishを代替する]]
 
 私は簡便性と構造化のバランスから、リストを用いたアウトライナー形式を用いることが多い。上記例は単純にObsidian関連というだけの単純な抽出で作成したが、粒度が大きすぎた場合は切り出すこともできるし、分かりにくい場合は記述的にすることもできる。必要な時に必要なコンテキストのみの地図をつくると良い。例えば、私は自作プラグイン用のMOCを作成していて、プラグイン作成に必要な知識はそこから索引すれば良いことになっている。これはワークスペースとしての要素(本記事で指すところの次元)に焦点を当てたMOCとなっている。
 
