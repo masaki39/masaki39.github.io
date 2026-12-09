@@ -32,6 +32,7 @@ jobs:
           node-version: 24
           cache: pnpm
       - name: Cache Quartz plugins
+        id: plugins-cache
         uses: actions/cache@v5
         with:
           path: .quartz/plugins
@@ -41,6 +42,8 @@ jobs:
       - name: Install Dependencies
         run: pnpm install --frozen-lockfile
       - name: Install Quartz plugins
+        # 全プラグインが dist を gitignore しているため、install はキャッシュがあっても毎回全ビルドする
+        if: steps.plugins-cache.outputs.cache-hit != 'true'
         run: pnpm quartz plugin install
       - name: Normalize content filenames to NFC
         run: node scripts/normalize-content-nfc.mjs
