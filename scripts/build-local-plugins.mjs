@@ -15,6 +15,12 @@ import * as esbuild from "esbuild"
 import { readdirSync, existsSync, statSync } from "node:fs"
 import { join, dirname } from "node:path"
 import { fileURLToPath } from "node:url"
+import { createRequire } from "node:module"
+
+// sass is a dependency of esbuild-sass-plugin, not of the host itself, so pnpm
+// doesn't expose it at the root.
+const require = createRequire(import.meta.url)
+const sass = createRequire(require.resolve("esbuild-sass-plugin"))("sass")
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..")
 const pluginsRoot = join(root, "quartz-plugins")
@@ -33,7 +39,6 @@ const textLoaderPlugin = {
   name: "scss-and-inline-as-text",
   setup(build) {
     build.onLoad({ filter: /\.scss$/ }, async (args) => {
-      const sass = await import("sass")
       const result = sass.compile(args.path)
       return { contents: result.css, loader: "text" }
     })
